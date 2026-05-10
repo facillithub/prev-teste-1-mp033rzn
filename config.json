@@ -1,0 +1,20 @@
+{
+  "nomeEmpresa": "teste 1",
+  "slogan": "teste 1",
+  "corPrimaria": "#5CA3FF",
+  "corSecundaria": "#1A1A2E",
+  "fonteTitulo": "Playfair Display",
+  "fonteCopo": "Inter",
+  "telefone": "teste 1",
+  "numeroWhatsApp": "teste",
+  "email": "teste",
+  "endereco": "teste",
+  "urlMaps": "teste",
+  "instagram": "teste",
+  "modoPrevia": true,
+  "features": {
+    "seo_schema": true,
+    "google_maps": true,
+    "whatsapp_button": true
+  }
+}
